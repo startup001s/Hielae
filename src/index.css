@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#FBFBF9] text-[#06281E] antialiased selection:bg-[#D97706] selection:text-white overflow-x-hidden;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Subtle Ledger Line Grid */
+.capital-canvas {
+  background-color: #FBFBF9;
+  background-image: 
+    linear-gradient(to right, rgba(6, 40, 30, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 40, 30, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Elevated Executive Spend Card */
+.spend-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(6, 40, 30, 0.12);
+  box-shadow: 0 14px 34px -10px rgba(6, 40, 30, 0.07);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.spend-card:hover {
+  transform: translateY(-4px);
+  border-color: #D97706;
+  box-shadow: 0 22px 44px -12px rgba(217, 119, 6, 0.14);
+}
+
+/* Quote & Contract Audit Sweep Animation */
+@keyframes capital-sweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+.animate-capital-sweep {
+  animation: capital-sweep 1.5s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FBFBF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #9CA3AF;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06281E;
+}
